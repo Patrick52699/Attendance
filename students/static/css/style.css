@@ -1,0 +1,256 @@
+
+/* GENERAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f5f9;
+    color: #334155;
+    padding: 30px 15px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 1250px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #1e40af, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 16px;
+    color: #dbeafe;
+}
+
+/* FORM SECTION */
+.form-section {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 35px;
+}
+
+.form-section h2 {
+    color: #1e40af;
+    margin-bottom: 25px;
+    font-size: 23px;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 12px;
+}
+
+/* FORM GRID */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* FORM GROUP */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+/* INPUT AND SELECT */
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* REGISTER BUTTON */
+.submit-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    margin-top: 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+}
+
+/* STUDENT TABLE */
+.student-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    overflow: hidden;
+}
+
+.student-table thead {
+    background: #1e40af;
+    color: white;
+}
+
+.student-table th {
+    padding: 15px 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.student-table td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+.student-table tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.student-table tbody tr:hover {
+    background: #eff6ff;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 8px 13px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #991b1b;
+}
+
+/* UPDATE BUTTON */
+.update-btn {
+    display: inline-block;
+    background: #16a34a;
+    color: white;
+    text-decoration: none;
+    padding: 8px 13px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+
+.update-btn:hover {
+    background: #15803d;
+}
+
+/* FOOTER */
+.footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 35px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* AUTHOR NAME */
+.container > p {
+    margin-top: 15px;
+    color: #64748b;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-table {
+        min-width: 900px;
+    }
+
+    /* Allow horizontal scrolling */
+    .container {
+        overflow-x: auto;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .header {
+        padding: 25px 10px;
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .form-section {
+        padding: 15px;
+    }
+
+    .submit-btn {
+        width: 100%;
+    }
+}
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}

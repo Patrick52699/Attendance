@@ -1,0 +1,105 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="{% static 'css/update.css' %}">
+    <title>Update Student</title>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h2>Update Student</h2>
+            <p>Edit the student's information below</p>
+        </div>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Student ID</label>
+                    <input type="text" name="student_id"
+                           value="{{ student.student_id }}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" name="name"
+                           value="{{ student.name }}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" name="email"
+                           value="{{ student.email }}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Telephone</label>
+                    <input type="text" name="telephone"
+                           value="{{ student.telephone }}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Province</label>
+                    <input type="text" name="province"
+                           value="{{ student.province }}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>District</label>
+                    <input type="text" name="district"
+                           value="{{ student.district }}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Sector</label>
+                    <input type="text" name="sector"
+                           value="{{ student.sector }}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender</label>
+                    <select name="gender" required>
+                        <option value="Male"
+                            {% if student.gender == "Male" %}selected{% endif %}>
+                            Male
+                        </option>
+
+                        <option value="Female"
+                            {% if student.gender == "Female" %}selected{% endif %}>
+                            Female
+                        </option>
+
+                         <option value="Other"
+                            {% if student.gender == "Other" %}selected{% endif %}>
+                            Other
+                        </option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn save-btn">
+                    Save Changes
+                </button>
+
+                <a href="{% url 'home' %}" class="btn cancel-btn">
+                    Cancel
+                </a>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
